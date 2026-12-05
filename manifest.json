@@ -1,6 +1,6 @@
 {
     "display_name": "Message Chunker",
-    "version": "1.0.5",
+    "version": "1.0.6",
     "description": "Increases API cache hit rate by truncating the chat history in larger chunks during context generation, rather than message-by-message.",
     "author": "Arczium",
     "homePage": "https://github.com/Arczium/ST-Message-Chunker",
